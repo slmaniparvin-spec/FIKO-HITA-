@@ -1,0 +1,176 @@
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: #080b18;
+  color: white;
+  font-family: Arial, sans-serif;
+  text-align: center;
+}
+
+header {
+  padding: 25px 10px;
+}
+
+.logo {
+  font-size: 30px;
+  font-weight: bold;
+  letter-spacing: 3px;
+}
+
+.logo span {
+  color: #b66cff;
+}
+
+.subtitle {
+  color: #8992b2;
+  font-size: 11px;
+  margin-top: 8px;
+}
+
+main {
+  width: 100%;
+  max-width: 550px;
+  margin: auto;
+  padding: 10px 15px;
+}
+
+.characters {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+}
+
+button {
+  border: none;
+  border-radius: 14px;
+  padding: 13px 20px;
+  background: #202943;
+  color: white;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+button.selected {
+  background: #315cdb;
+}
+
+.orb-container {
+  height: 280px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.orb {
+  width: 185px;
+  height: 185px;
+  border-radius: 50%;
+  background: radial-gradient(
+    circle at 35% 30%,
+    #d8ffff,
+    #258aff 35%,
+    #2525a9 65%,
+    #090b20
+  );
+  box-shadow: 0 0 35px #258aff, 0 0 90px #2848cf;
+  animation: float 3s infinite ease-in-out;
+  transition: .5s;
+}
+
+.orb.hita {
+  background: radial-gradient(
+    circle at 35% 30%,
+    #ffe2ff,
+    #e65bff 35%,
+    #7925bd 65%,
+    #180b35
+  );
+  box-shadow: 0 0 35px #d45bff, 0 0 90px #8c2bd0;
+}
+
+.orb.listening {
+  animation: pulse .7s infinite;
+}
+
+@keyframes float {
+  50% { transform: scale(1.08); }
+}
+
+@keyframes pulse {
+  50% {
+    transform: scale(1.2);
+    filter: brightness(1.6);
+  }
+}
+
+h2 {
+  margin: 0;
+  font-size: 25px;
+}
+
+#status {
+  color: #aab1cc;
+  min-height: 24px;
+}
+
+.chat {
+  background: #11182b;
+  border: 1px solid #29324d;
+  border-radius: 18px;
+  padding: 14px;
+  margin: 15px 0;
+  height: 190px;
+  overflow-y: auto;
+  text-align: start;
+}
+
+.message {
+  margin: 10px 0;
+  line-height: 1.7;
+  overflow-wrap: anywhere;
+}
+
+.user-message { color: #91baff; }
+.ai-message { color: #e4c4ff; }
+
+.input-area {
+  display: flex;
+  gap: 7px;
+}
+
+input {
+  min-width: 0;
+  flex: 1;
+  background: #151e33;
+  color: white;
+  border: 1px solid #34405d;
+  border-radius: 14px;
+  padding: 12px;
+  font-size: 15px;
+}
+
+#sendBtn { background: #6943b8; }
+#micBtn { background: #315cdb; font-size: 19px; }
+
+.settings {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 15px;
+}
+
+.settings button {
+  font-size: 12px;
+  padding: 11px;
+}
+
+footer {
+  color: #747f9f;
+  font-size: 11px;
+  padding: 20px;
+}
